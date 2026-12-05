@@ -14,7 +14,7 @@ links.querySelectorAll('a').forEach(a =>
 
 
 // Fade-in on scroll
-const items = document.querySelectorAll('.section-title, .job, .card, .skill-box, .stats li, .cert-list li');
+const items = document.querySelectorAll('.section-title, .job, .card, .gallery .ph, .skills-grid > div, .edu-list li');
 items.forEach(el => el.classList.add('reveal'));
 if ('IntersectionObserver' in window) {
   const io = new IntersectionObserver(entries => {

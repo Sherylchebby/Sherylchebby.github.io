@@ -3,91 +3,81 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sheryl Chebet | ICT Trainer &amp; IT Support</title>
-  <meta name="description" content="Portfolio of Sheryl Chebet, Computer Science graduate and TVET ICT &amp; Computer Science trainer with experience in IT support, networking and cybersecurity awareness.">
+  <title>Sheryl Chebet</title>
+  <meta name="description" content="Sheryl Chebet teaches ICT and Computer Science in Nakuru, Kenya, and has a background in IT support, networking and keeping systems running.">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="nav">
     <div class="container nav-inner">
-      <a href="#top" class="logo">SC<span>.</span></a>
+      <a href="#top" class="logo" aria-label="Sheryl Chebet, home"><img src="assets/brand/logo-header.svg" alt="chebet"></a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
       <nav class="nav-links">
         <a href="#about">About</a>
-        <a href="#experience">Experience</a>
+        <a href="#experience">Work</a>
         <a href="#projects">Projects</a>
+        <a href="#teaching">Teaching</a>
         <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#contact" class="btn btn-small">Contact</a>
+        <a href="#contact" class="btn btn-small">Say hello</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <!-- HERO -->
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-photo">
-          <!-- To add your photo: save it as assets/photo.jpg (square works best). Initials show until then. -->
+          <!-- To change the photo, replace assets/photo.jpg (a square photo works best). -->
           <img src="assets/photo.jpg" alt="Sheryl Chebet" onerror="this.remove()">
           <span class="initials" aria-hidden="true">SC</span>
         </div>
         <div class="hero-text">
-        <p class="eyebrow mono">&gt; hello, world</p>
-        <h1>Sheryl Chebet</h1>
-        <p class="tagline">Computer Science graduate and <strong>TVET Trainer in ICT &amp; Computer Science</strong>, with hands-on experience in IT support, networking and cybersecurity awareness.</p>
-        <p class="location">Nakuru, Kenya</p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn">Get in touch</a>
-          <a href="#experience" class="btn btn-ghost">View my work</a>
-        </div>
-        <div class="socials">
-          <a href="https://www.linkedin.com/in/sheryl-chebet" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/Sherylchebby" target="_blank" rel="noopener">GitHub</a>
-          <a href="mailto:sherylchebukto@gmail.com">Email</a>
-        </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <div class="container">
-        <h2 class="section-title"><span class="mono">01.</span> About me</h2>
-        <div class="about-grid">
-          <div>
-            <p>I'm a Computer Science graduate and TVET Trainer with practical experience teaching ICT and Computer Science, supervising hands-on laboratory work, supporting users, and troubleshooting Windows and network issues.</p>
-            <p>I enjoy explaining technical ideas clearly and helping learners build confidence through practical exercises. My background spans IT support and ICT operations in business, aviation, and public-health environments.</p>
-            <p>Today I teach ICT and Computer Science at Molo Technical and Vocational College, where I run practical lab sessions and help learners build real, working skills.</p>
+          <p class="hi">Hi, I'm</p>
+          <h1>Sheryl Chebet</h1>
+          <p class="tagline">I teach ICT and Computer Science, and before that I spent a few years keeping computers, networks and the people who rely on them running smoothly.</p>
+          <p class="location">Nakuru, Kenya</p>
+          <div class="hero-actions">
+            <a href="#experience" class="btn">See my work</a>
+            <a href="mailto:sherylchebukto@gmail.com" class="btn btn-ghost">Email me</a>
           </div>
-          <ul class="stats">
-            <li><strong>4+</strong><span>ICT roles across education, business, aviation &amp; health</span></li>
-            <li><strong>3</strong><span>Software &amp; systems projects</span></li>
-            <li><strong>CCNA</strong><span>Certification in progress</span></li>
-          </ul>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/sheryl-chebet" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Sherylchebby" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2 class="section-title">A bit about me</h2>
+        <p>I studied Computer Science at The Catholic University of Eastern Africa, but a lot of what I know about IT I learned by fixing things for real people. A printer that stops working before a meeting. A laptop that won't connect. A system someone needs back up right now.</p>
+        <p>That work has taken me to some very different places. At Kenya Airports Authority I saw how much reliability and controlled access matter. At NASCOP I learned that health records have to be right, not almost right. At Eldocoin I was the person colleagues called when something broke, and I kept their systems, network and surveillance setup running.</p>
+        <p>Now I'm in the classroom and the computer lab at Molo Technical and Vocational College. I teach programming, networking, databases and web basics, and I try to make every lesson something learners can actually do with their hands, not just read about.</p>
+        <p>On the side I'm working towards my CCNA. Back at university I also helped start a programme that taught basic digital skills to students from other faculties, which is probably where I first realised how much I enjoy teaching.</p>
+      </div>
+    </section>
+
     <section id="experience" class="section section-alt">
       <div class="container">
-        <h2 class="section-title"><span class="mono">02.</span> Experience</h2>
+        <h2 class="section-title">Where I've worked</h2>
         <div class="timeline">
           <article class="job">
             <div class="job-head">
               <h3>TVET Trainer, ICT &amp; Computer Science</h3>
-              <span class="date">Jul 2026 – Present</span>
+              <span class="date">Jul 2026 – now</span>
             </div>
             <p class="org">Molo Technical and Vocational College</p>
             <ul>
-              <li>Teach ICT and Computer Science units through practical lessons, demonstrations, discussions, and hands-on lab exercises.</li>
-              <li>Cover computer systems, programming, web technologies, databases, networking, system analysis, and safe use of digital resources.</li>
-              <li>Prepare schemes of work, lesson plans, assessments, and training records in line with the TVET curriculum.</li>
-              <li>Supervise practical sessions, assess learner competence, and encourage ethical, responsible use of technology.</li>
+              <li>I teach ICT and Computer Science units with a lot of hands-on lab time: computer systems, programming, web technologies, databases, networking and system analysis.</li>
+              <li>I plan the term myself: schemes of work, lesson plans, assessments and training records that follow the TVET curriculum.</li>
+              <li>I run and supervise practical sessions, assess what learners can really do, and talk with them about using technology safely and responsibly.</li>
             </ul>
           </article>
           <article class="job">
@@ -97,34 +87,34 @@
             </div>
             <p class="org">Eldocoin Investment Co. Ltd</p>
             <ul>
-              <li>Resolved day-to-day computer, software, device, and connectivity problems, following up until fixed.</li>
-              <li>Assisted with network troubleshooting and system monitoring to keep business systems available.</li>
-              <li>Managed surveillance-related systems and responded to issues affecting operations.</li>
-              <li>Maintained accurate internal records and helped prepare routine reports.</li>
+              <li>Helped colleagues with everyday computer, software, device and connection problems, and followed up until they were actually fixed.</li>
+              <li>Troubleshot the network and kept an eye on systems so the business could keep working.</li>
+              <li>Looked after the surveillance systems and handled issues that got in the way of normal operations.</li>
+              <li>Kept internal records accurate and helped put together routine reports.</li>
             </ul>
           </article>
           <article class="job">
             <div class="job-head">
               <h3>ICT Intern</h3>
-              <span class="date">May 2024 – Jul 2024</span>
+              <span class="date">May – Jul 2024</span>
             </div>
             <p class="org">Kenya Airports Authority</p>
             <ul>
-              <li>Supported ICT operations in a regulated aviation environment requiring reliability and controlled access.</li>
-              <li>Troubleshot computers, printers, projectors, software, and basic network issues for end users.</li>
-              <li>Performed repairs, OS installations, endpoint setup, and routine system monitoring.</li>
+              <li>Supported ICT operations in an aviation setting, where systems have to stay up and access is tightly controlled.</li>
+              <li>Fixed computers, printers, projectors, software and basic network problems for staff.</li>
+              <li>Did repairs, installed operating systems, set up new machines and helped monitor systems.</li>
             </ul>
           </article>
           <article class="job">
             <div class="job-head">
               <h3>ICT Intern</h3>
-              <span class="date">May 2023 – Jul 2023</span>
+              <span class="date">May – Jul 2023</span>
             </div>
             <p class="org">National AIDS and STI Control Programme (NASCOP)</p>
             <ul>
-              <li>Resolved routine technical issues and supported users with basic networking and ICT services.</li>
-              <li>Performed data entry and validation to improve accuracy of programme records.</li>
-              <li>Set up and supported virtual meetings for dependable digital collaboration.</li>
+              <li>Sorted out everyday technical issues and helped staff with basic networking and ICT services.</li>
+              <li>Entered and checked programme data so the records were complete and correct.</li>
+              <li>Set up and ran virtual meetings so teams could work together without hiccups.</li>
             </ul>
           </article>
           <article class="job">
@@ -134,95 +124,111 @@
             </div>
             <p class="org">Dominant Investments</p>
             <ul>
-              <li>Managed the point-of-sale system, transactions, inventory, stock-taking, customer support, and online marketing.</li>
+              <li>Ran the point-of-sale system, sales, inventory and stock-taking, looked after customers, and handled the online marketing.</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS -->
     <section id="projects" class="section">
       <div class="container">
-        <h2 class="section-title"><span class="mono">03.</span> Projects</h2>
+        <h2 class="section-title">Things I've built</h2>
         <div class="cards">
           <article class="card">
-            <p class="card-tag mono">Academic project</p>
-            <h3>Smart Recycling System for Plastic Bottles</h3>
-            <p>A database-backed smart recycling concept using RFID and sensors to track activity and allocate reward points.</p>
-            <ul class="chips"><li>RFID</li><li>Sensors</li><li>Firebase</li><li>Systems integration</li></ul>
+            <!-- Add a photo: save it as assets/projects/recycling.jpg -->
+            <div class="ph"><img src="assets/projects/recycling.jpg" alt="Smart recycling system" onerror="this.remove()"><span>Photo coming soon</span></div>
+            <h3>Smart recycling for plastic bottles</h3>
+            <p>A school project that rewards people for recycling. RFID tags and sensors track each bottle dropped in, and a database adds reward points to the right person. Getting the hardware and the data to talk to each other taught me a lot about troubleshooting.</p>
+            <p class="tech">RFID · sensors · Firebase</p>
           </article>
           <article class="card">
-            <p class="card-tag mono">Software project</p>
-            <h3>Custom Point-of-Sale System</h3>
-            <p>A POS system supporting sales processing and stock tracking, built around transactional workflows and reliable database records.</p>
-            <ul class="chips"><li>SQL</li><li>MySQL</li><li>Business systems</li></ul>
+            <!-- Add a screenshot: save it as assets/projects/pos.jpg -->
+            <div class="ph"><img src="assets/projects/pos.jpg" alt="Point-of-sale system" onerror="this.remove()"><span>Screenshot coming soon</span></div>
+            <h3>Point-of-sale system</h3>
+            <p>A POS system for processing sales and keeping track of stock. Having run a real till before, I knew the parts that had to be dependable: every sale recorded, every item counted.</p>
+            <p class="tech">SQL · MySQL</p>
           </article>
           <article class="card">
-            <p class="card-tag mono">Web project</p>
-            <h3>School-Fit Uniforms E-Commerce Website</h3>
-            <p>An online store for school uniforms, applying web-development and user-focused design skills.</p>
-            <ul class="chips"><li>HTML/CSS</li><li>Web development</li><li>UX</li></ul>
+            <!-- Add a screenshot: save it as assets/projects/school-fit.jpg -->
+            <div class="ph"><img src="assets/projects/school-fit.jpg" alt="School-Fit Uniforms website" onerror="this.remove()"><span>Screenshot coming soon</span></div>
+            <h3>School-Fit Uniforms</h3>
+            <p>An online shop for school uniforms. I kept it simple so it's easy to find the right item and order without hunting around.</p>
+            <p class="tech">HTML · CSS · web design</p>
           </article>
-        </div>
-        <div class="card card-wide">
-          <p class="card-tag mono">Leadership</p>
-          <h3>Co-Initiator, Digital Skills Training Initiative</h3>
-          <p>Co-launched a student-led programme introducing students from different faculties to basic computing and digital skills, supporting coordination, peer learning, and accessible technology education.</p>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="section section-alt">
+    <section id="teaching" class="section section-alt">
       <div class="container">
-        <h2 class="section-title"><span class="mono">04.</span> Skills</h2>
+        <h2 class="section-title">In the classroom</h2>
+        <p class="lead">Most of my lessons happen in the lab. I'd rather learners break something and fix it themselves than copy notes about it.</p>
+        <div class="gallery">
+          <!-- Add photos: save them as assets/teaching/1.jpg, 2.jpg and 3.jpg -->
+          <div class="ph"><img src="assets/teaching/1.jpg" alt="Teaching a lab session" onerror="this.remove()"><span>Photo coming soon</span></div>
+          <div class="ph"><img src="assets/teaching/2.jpg" alt="Helping learners at the computers" onerror="this.remove()"><span>Photo coming soon</span></div>
+          <div class="ph"><img src="assets/teaching/3.jpg" alt="In the computer lab" onerror="this.remove()"><span>Photo coming soon</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">What I work with</h2>
         <div class="skills-grid">
-          <div class="skill-box">
-            <h3>Cybersecurity &amp; Systems</h3>
-            <ul class="chips"><li>Cyber hygiene</li><li>Security awareness</li><li>Access &amp; account support</li><li>Secure records handling</li><li>Windows support</li><li>OS installation</li><li>System monitoring</li></ul>
+          <div>
+            <h3>Security and systems</h3>
+            <p>Cyber hygiene and security awareness, user accounts and access, handling records securely, Windows support, installing operating systems, system monitoring.</p>
           </div>
-          <div class="skill-box">
-            <h3>Networking &amp; IT Support</h3>
-            <ul class="chips"><li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>VPN concepts</li><li>Diagnostics</li><li>Endpoint setup</li><li>Incident escalation</li><li>Surveillance systems</li></ul>
+          <div>
+            <h3>Networking and support</h3>
+            <p>TCP/IP, DNS, DHCP, VPN concepts, hardware and software diagnostics, setting up devices and peripherals, network troubleshooting, escalating incidents, surveillance systems.</p>
           </div>
-          <div class="skill-box">
-            <h3>Data &amp; Development</h3>
-            <ul class="chips"><li>SQL</li><li>MySQL</li><li>Firebase Realtime DB</li><li>Data validation</li><li>Git &amp; GitHub</li><li>Excel</li><li>Web development</li></ul>
+          <div>
+            <h3>Data and development</h3>
+            <p>SQL and MySQL, Firebase Realtime Database, data validation, Git and GitHub, Excel, building websites.</p>
           </div>
-          <div class="skill-box">
-            <h3>Teaching &amp; Learner Support</h3>
-            <ul class="chips"><li>Lesson planning</li><li>Demonstrations</li><li>Lab supervision</li><li>Assessment</li><li>Technical guidance</li><li>Peer learning</li></ul>
+          <div>
+            <h3>Teaching</h3>
+            <p>Lesson planning, practical demonstrations, running labs, assessing learners, peer learning, and explaining tricky ideas in plain words.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- EDUCATION -->
-    <section id="education" class="section">
+    <section id="education" class="section section-alt">
       <div class="container">
-        <h2 class="section-title"><span class="mono">05.</span> Education &amp; Training</h2>
-        <div class="edu-grid">
-          <article class="card">
-            <p class="card-tag mono">2021 – 2025</p>
-            <h3>B.Sc. Computer Science</h3>
-            <p>The Catholic University of Eastern Africa · Second Class Upper Division</p>
-          </article>
-        </div>
-        <h3 class="sub-title">Professional development</h3>
-        <ul class="cert-list">
-          <li><strong>Cisco Certified Network Associate (CCNA)</strong> <span class="badge">In progress</span></li>
-          <li><strong>Geospatial Data Management for Energy Access Modelling and Planning</strong> · Climate Compatible Growth, Mar 2026</li>
-          <li><strong>OnSSET / Global Electrification Platform</strong> training</li>
+        <h2 class="section-title">Education and training</h2>
+        <ul class="edu-list">
+          <li>
+            <strong>B.Sc. Computer Science</strong>, Second Class Upper Division
+            <span>The Catholic University of Eastern Africa, 2021 – 2025</span>
+          </li>
+          <li>
+            <strong>Cisco Certified Network Associate (CCNA)</strong>
+            <span>In progress</span>
+          </li>
+          <li>
+            <strong>Geospatial Data Management for Energy Access Modelling and Planning</strong>
+            <span>Climate Compatible Growth, March 2026</span>
+          </li>
+          <li>
+            <strong>OnSSET / Global Electrification Platform</strong>
+            <span>Training</span>
+          </li>
+          <li>
+            <strong>Helped start the Digital Skills Training Initiative</strong>
+            <span>A student-run programme teaching basic computing to students from other faculties</span>
+          </li>
         </ul>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section section-alt contact">
-      <div class="container">
-        <h2 class="section-title center"><span class="mono">06.</span> Let's connect</h2>
-        <p class="contact-text">Whether it's teaching, IT support or a technical project, I'd be glad to hear from you. My inbox is always open.</p>
+    <section id="contact" class="section contact">
+      <div class="container narrow">
+        <h2 class="section-title">Say hello</h2>
+        <p class="contact-text">Email is the easiest way to reach me. I'm always happy to talk about IT support, teaching, or something you're building.</p>
         <a href="mailto:sherylchebukto@gmail.com" class="btn btn-big">sherylchebukto@gmail.com</a>
         <div class="socials center">
           <a href="https://www.linkedin.com/in/sheryl-chebet" target="_blank" rel="noopener">LinkedIn</a>
